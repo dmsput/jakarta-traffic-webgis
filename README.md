@@ -15,7 +15,7 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
 | `assets/app.js` | Peta Leaflet, penanda, pemutar live (popup atau dialog), filter, pencarian, mode simulasi |
 | `tools/` | Skrip pembangun posisi kamera dari nama gerbang/simpang susun dan KM (Python, lihat `tools/README.md`) |
-| `data/stations.js` | 332 kamera live: 56 dinilai manual, 276 belum dinilai (214 berpenanda di peta, sisanya diputar dari daftar) |
+| `data/stations.js` | 333 kamera live: 56 dinilai manual, 277 belum dinilai (215 berpenanda di peta, sisanya diputar dari daftar) |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:
 
@@ -32,12 +32,12 @@ lalu kunjungi <http://127.0.0.1:8765/>.
   Ini bergantung pada asumsi KM ujung ruas (Tol Dalam Kota: ujung timur KM 28+600; Serpong–Balaraja: ujung timur KM 12+600; Depok–Antasari: KM 0 di Antasari), jadi penanda ada di jalan tol
   tetapi bisa meleset sepanjang jalan. Posisi awal yang diinterpolasi lurus sempat meleset sampai 3,8 km dan sudah dikoreksi. Kamera tingkat "kelurahan" memakai titik tengah wilayah.
   Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
-  Untuk 276 kamera tambahan, posisi diturunkan dari nama pada sumbernya: simpang susun dan gerbang tol dicocokkan ke OSM, lalu kamera disebar di antara dua simpang susun menurut nomor KM
+  Untuk 276 kamera tambahan (ditambah satu kamera jalan nasional, CT-05 Cakung Timur 1 dari halaman CCTV non-tol Bina Marga, yang hanya diberi titik tengah kelurahan), posisi diturunkan dari nama pada sumbernya: simpang susun dan gerbang tol dicocokkan ke OSM, lalu kamera disebar di antara dua simpang susun menurut nomor KM
   (tingkat "segmen", ±2 km; arah KM disimpulkan dari segmen tetangga, atau di tengah segmen bila tak jelas); kamera bernama gerbang diletakkan di gerbangnya ("landmark", ±300 m);
   kamera kota JakCCTV memakai nama jalan pendek atau landmark ("jalan", ±2 km, ditumpuk-sebar agar bisa diklik). Kamera yang posisinya tak bisa dipastikan (116) **tidak diberi penanda**
   dan diputar dari daftar. Posisi ini tidak diverifikasi di lapangan.
   Label arah A/B mengikuti teks yang tertera pada video; di halaman Bina Marga label itu tertukar untuk sebagian kamera (KM 12+750 sampai 16+650).
-- **Repositori memuat URL HLS publik untuk 330 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
+- **Repositori memuat URL HLS publik untuk 331 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
   hanya saat titik diklik; tidak ada proxy, penyalinan, atau perekaman. Konsekuensinya pelat nomor pada video bisa terlihat, sama seperti di situs resmi.
   **Tidak ada gambar/frame CCTV di repositori.** URL bisa berubah atau mati kapan saja (pemutar menampilkan pesan bila gagal).
 - **Cakupan:** kamera tol Bina Marga dan kamera kota JakCCTV (Pemprov DKI) yang hidup dan live, tanpa kawasan Bekasi (ruas Jakarta–Cikampek hanya bagian Cawang–Halim, JORR E hanya Pulo Gebang–Rorotan).

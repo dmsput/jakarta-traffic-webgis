@@ -93,7 +93,14 @@
     if (window.Hls && window.Hls.isSupported()) {
       var h = new window.Hls({ maxBufferLength: 8, capLevelToPlayerSize: true, lowLatencyMode: false });
       cam.hls = h; h.loadSource(s.stream); h.attachMedia(v);
-      h.on(window.Hls.Events.ERROR, function (_e, d) { if (d.fatal) fail("Stream tidak dapat dimuat (kamera mungkin offline)."); });
+      /* beberapa server menyalakan stream setelah diminta: playlist kosong ~10 dtk pertama, jadi manifes diulang sebelum dianggap gagal */
+      var tries = 0;
+      h.on(window.Hls.Events.ERROR, function (_e, d) {
+        if (!d.fatal) return;
+        if (tries < 4 && /manifest|levelEmpty/i.test(d.details || "")) {
+          tries++; setTimeout(function () { if (cam.hls === h) h.loadSource(s.stream); }, 4000);
+        } else fail("Stream tidak dapat dimuat (kamera mungkin offline).");
+      });
     } else if (v.canPlayType("application/vnd.apple.mpegurl")) {
       v.src = s.stream; v.addEventListener("error", function () { fail("Stream tidak dapat dimuat (kamera mungkin offline)."); }, { once: true });
     } else { fail("Browser ini tidak mendukung pemutar HLS."); return; }
