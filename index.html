@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jakarta Traffic Vision — Dashboard WebGIS Kepadatan Lalu Lintas</title>
+  <meta name="description" content="Prototipe dashboard WebGIS smart city untuk memantau kepadatan lalu lintas tol Jakarta dari CCTV publik, hanya jenis kendaraan dan kepadatan, tanpa identitas kendaraan.">
+  <meta name="theme-color" content="#070b1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b1a'/%3E%3Cpath d='M5 26V15h5v11zm7 0V8h6v18zm8 0V13h7v13z' fill='%2338e1ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <canvas id="skyline" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <div class="eyebrow">Smart City · Jakarta</div>
+      <h1>Jakarta Traffic Vision</h1>
+      <p class="lead">Dashboard WebGIS untuk membaca kepadatan lalu lintas dari CCTV publik. Yang dianalisis hanya <strong>jenis kendaraan dan kepadatan</strong>, tidak pernah identitas kendaraan.</p>
+      <div class="badges">
+        <span class="badge">PROTOTIPE</span>
+        <span class="badge warn">Pengamatan manual · 22 Des 2026</span>
+        <span class="badge">Bukan layanan resmi</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="sim-banner" role="status">MODE SIMULASI: angka di bawah acak, hanya untuk memperlihatkan tampilan. Bukan data nyata.</div>
+
+    <section class="kpis" aria-label="Ringkasan">
+      <div class="card kpi cyan"><div class="label">Kamera diuji</div><div class="value" id="kTested">–</div><div class="sub">6 ruas tol berbeda</div></div>
+      <div class="card kpi red"><div class="label">Titik padat</div><div class="value" id="kPadat">–</div><div class="sub">saat pengamatan</div></div>
+      <div class="card kpi green"><div class="label">Resolusi tertinggi</div><div class="value" id="kRes">–</div><div class="sub">terendah: 480×360</div></div>
+      <div class="card kpi cyan"><div class="label">Identitas kendaraan disimpan</div><div class="value">0</div><div class="sub">tanpa pelat nomor, tanpa frame mentah</div></div>
+    </section>
+
+    <section class="grid">
+      <div class="card mapwrap">
+        <div class="maptop">
+          <h2>Peta titik pantau</h2>
+          <div class="legend" aria-label="Legenda status">
+            <span><i class="dot" style="color:var(--lengang);background:var(--lengang)"></i>Lengang</span>
+            <span><i class="dot" style="color:var(--lancar);background:var(--lancar)"></i>Lancar</span>
+            <span><i class="dot" style="color:var(--padat);background:var(--padat)"></i>Padat</span>
+          </div>
+        </div>
+        <div id="map" role="application" aria-label="Peta interaktif titik pantau CCTV"></div>
+      </div>
+
+      <aside class="card side">
+        <h2>Daftar kamera</h2>
+        <div class="chips" id="chips" role="group" aria-label="Saring berdasarkan status"></div>
+        <label class="toggle"><input type="checkbox" id="simToggle"> Tampilkan simulasi live (data acak untuk demo)</label>
+        <div id="list"></div>
+      </aside>
+    </section>
+
+    <section class="row2">
+      <div class="card section">
+        <h2>Alur pengembangan</h2>
+        <ol class="steps">
+          <li class="done"><span class="ic">✓</span><div>Inventarisasi stream CCTV publik<small>258 kamera tol terdaftar; sekitar 80% playlist merespons pada sampel 30 kamera.</small></div></li>
+          <li class="done"><span class="ic">✓</span><div>Ambil frame uji dari 6 ruas<small>6 dari sekitar 46 percobaan menghasilkan gambar; sisanya gagal didekode atau host tidak ada.</small></div></li>
+          <li class="now"><span class="ic">3</span><div>Deteksi jenis kendaraan (YOLO)<small>Belum dijalankan. Bobot pralatih perlu fine-tuning pada frame CCTV tol.</small></div></li>
+          <li><span class="ic">4</span><div>Pelacakan dan hitung lintasan<small>ByteTrack, garis hitung per lajur.</small></div></li>
+          <li><span class="ic">5</span><div>Skor kepadatan per interval<small>Disimpan sebagai agregat, bukan gambar.</small></div></li>
+          <li><span class="ic">6</span><div>Dashboard live<small>Mengganti pengamatan manual di halaman ini.</small></div></li>
+        </ol>
+      </div>
+      <div class="card section privacy">
+        <h2>Prinsip privasi</h2>
+        <ul>
+          <li>Hanya <strong>kelas kendaraan</strong> (mobil, truk, bus) dan <strong>kepadatan</strong>.</li>
+          <li>Tidak ada pembacaan pelat nomor (ANPR/ALPR).</li>
+          <li>Frame diproses di memori lalu dibuang; yang disimpan hanya angka agregat.</li>
+          <li>Repositori ini tidak memuat URL stream maupun gambar CCTV.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Catatan data.</strong> Status pada peta adalah penilaian visual manusia terhadap satu frame per kamera (22 Des 2026, sekitar 10.55–10.57 WIB), bukan keluaran model. Koordinat adalah perkiraan dari landmark terdekat; dua kamera JORR belum dipetakan.</p>
+      <p>Proyek independen, tidak berafiliasi dengan Pemprov DKI Jakarta, Bina Marga, atau Jasa Marga. Kamera tol bersumber dari halaman publik Bina Marga; hak atas streamnya ada pada pemiliknya.</p>
+      <p>Peta © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Pencarian lokasi: OSM Nominatim (ODbL) · <a href="https://leafletjs.com">Leaflet</a> · Daftar kamera dirujuk dari <a href="https://github.com/SkyUnik/CCTV-Jakarta">SkyUnik/CCTV-Jakarta</a> (tidak disalin).</p>
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data/stations.js"></script>
+  <script src="assets/skyline.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

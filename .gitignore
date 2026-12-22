@@ -1,0 +1,13 @@
+# Jangan pernah commit gambar/frame/video CCTV atau stream mentah (memuat pelat nomor)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.ts
+*.m3u8
+frames/
+.venv/
+venv/
+__pycache__/
+.env
+.claude/
