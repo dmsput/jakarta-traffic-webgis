@@ -17,8 +17,9 @@ python tools/place_cameras.py --compare  # hitung posisi -> tools/out/positions.
 2. **Kamera ber-KM dengan segmen "A - B".** Kamera disebar di antara A dan B menurut nomor KM, sepanjang jalur terpendek di graf jalan tol OSM.
    Arah KM disimpulkan dari segmen tetangga (segmen mana yang ber-KM lebih rendah); bila tak jelas, kamera diletakkan di tengah segmen. Akurasi ±2 km.
 3. **Kamera bernama gerbang** diletakkan di gerbangnya (±300 m).
-4. **JakCCTV** memakai nama jalan pendek atau landmark lewat Nominatim (±2 km). Jalan panjang (mis. Jl. Jend. Gatot Subroto) sengaja tidak dipetakan.
-5. **Selebihnya tidak diberi koordinat.** Lebih baik tanpa penanda daripada penanda yang meleset.
+4. **JakCCTV** memakai nama jalan pendek atau landmark lewat Nominatim (±2 km). Jalan panjang hanya dipetakan bila bagian jalannya jelas dari nama sumber (mis. Jl. Jend. Gatot Subroto wilayah Jakarta Pusat, titik di Gelora/Bendungan Hilir); selain itu tidak diberi koordinat (Jl. S. Parman, Jl. KH. Mas Mansyur).
+5. **Kamera ber-KM tanpa nama segmen (JORR, Jagorawi, Akses Tanjung Priok, Jakarta–Merak, ...)** dipetakan lewat kalibrasi jarak jalur OSM: jarak sepanjang garis jalan tol OSM dari ujung ruas dibandingkan dengan KM gerbang/simpang susun pada tabel Wikipedia (hanya angka KM yang dipakai); selisih konstan menjadi offset, lalu posisi KM kamera = titik pada jalur di jarak `KM*1000 - offset`. Sisa median pada JORR 61 m dan Jagorawi 59 m. Skrip kalibrasi ini belum dikemas di `tools/`; kontribusi dipersilakan.
+6. **Selebihnya tidak diberi koordinat.** Lebih baik tanpa penanda daripada penanda yang meleset.
 
 Tolok ukur kewajaran: jarak jalur di graf harus masuk akal terhadap jarak lurus dan terhadap rentang KM kamera; jika tidak, dipakai garis lurus antar simpang susun,
 atau kamera ditolak bila jarak segmen tak masuk akal.
