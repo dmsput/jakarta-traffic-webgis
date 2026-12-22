@@ -3,8 +3,8 @@
 Prototipe dashboard **WebGIS bertema smart city** untuk memantau kepadatan lalu lintas tol Jakarta dari CCTV publik.
 Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pelat nomor atau identitas kendaraan.
 
-> **Status: prototipe.** Status "padat / lancar / lengang" pada peta adalah **penilaian visual manusia** terhadap satu frame per kamera
-> (22 Des 2026, sekitar 10.55–10.57 WIB), **bukan keluaran model**. Model deteksi belum dijalankan.
+> **Status: prototipe.** Semua kamera di dashboard hidup dan memutar siaran live saat diuji (22 Des 2026). Status "padat / lancar / lengang" hanya ada untuk 56 kamera yang sempat
+> dinilai manusia pada satu frame (sekitar 10.55–10.57 WIB), **bukan keluaran model**; kamera lain berstatus "belum dinilai". Model deteksi belum dijalankan.
 > Tombol "simulasi live" menghasilkan angka acak untuk demo tampilan dan selalu diberi label di antarmuka.
 
 ## Isi
@@ -13,8 +13,8 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | :--- | :--- |
 | `index.html` | Halaman dashboard (hero skyline, KPI, peta, daftar kamera) |
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
-| `assets/app.js` | Peta Leaflet, penanda, pemutar live di popup, filter, mode simulasi |
-| `data/stations.js` | 56 titik pantau hasil pengamatan manual |
+| `assets/app.js` | Peta Leaflet, penanda, pemutar live (popup atau dialog), filter, pencarian, mode simulasi |
+| `data/stations.js` | 332 kamera live: 56 dinilai manual, 276 belum dinilai (214 berpenanda di peta, sisanya diputar dari daftar) |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:
 
@@ -31,11 +31,16 @@ lalu kunjungi <http://127.0.0.1:8765/>.
   Ini bergantung pada asumsi KM ujung ruas (Tol Dalam Kota: ujung timur KM 28+600; Serpong–Balaraja: ujung timur KM 12+600; Depok–Antasari: KM 0 di Antasari), jadi penanda ada di jalan tol
   tetapi bisa meleset sepanjang jalan. Posisi awal yang diinterpolasi lurus sempat meleset sampai 3,8 km dan sudah dikoreksi. Kamera tingkat "kelurahan" memakai titik tengah wilayah.
   Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
+  Untuk 276 kamera tambahan, posisi diturunkan dari nama pada sumbernya: simpang susun dan gerbang tol dicocokkan ke OSM, lalu kamera disebar di antara dua simpang susun menurut nomor KM
+  (tingkat "segmen", ±2 km; arah KM disimpulkan dari segmen tetangga, atau di tengah segmen bila tak jelas); kamera bernama gerbang diletakkan di gerbangnya ("landmark", ±300 m);
+  kamera kota JakCCTV memakai nama jalan pendek atau landmark ("jalan", ±2 km, ditumpuk-sebar agar bisa diklik). Kamera yang posisinya tak bisa dipastikan (116) **tidak diberi penanda**
+  dan diputar dari daftar. Posisi ini tidak diverifikasi di lapangan.
   Label arah A/B mengikuti teks yang tertera pada video; di halaman Bina Marga label itu tertukar untuk sebagian kamera (KM 12+750 sampai 16+650).
-- **Repositori memuat URL HLS publik untuk 54 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
+- **Repositori memuat URL HLS publik untuk 330 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
   hanya saat titik diklik; tidak ada proxy, penyalinan, atau perekaman. Konsekuensinya pelat nomor pada video bisa terlihat, sama seperti di situs resmi.
   **Tidak ada gambar/frame CCTV di repositori.** URL bisa berubah atau mati kapan saja (pemutar menampilkan pesan bila gagal).
-- Kamera tol bersumber dari halaman publik Bina Marga (stream dihosting Jasa Marga). Hak atas stream ada pada pemiliknya;
+- **Cakupan:** kamera tol Bina Marga dan kamera kota JakCCTV (Pemprov DKI) yang hidup dan live, tanpa kawasan Bekasi (ruas Jakarta–Cikampek hanya bagian Cawang–Halim, JORR E hanya Pulo Gebang–Rorotan).
+- Kamera tol bersumber dari halaman publik Bina Marga (stream dihosting operator tol). Hak atas stream ada pada pemiliknya;
   periksa ketentuan penggunaannya sebelum membuat pipeline otomatis.
 - Daftar kamera dirujuk dari [SkyUnik/CCTV-Jakarta](https://github.com/SkyUnik/CCTV-Jakarta) (repo tersebut tidak mencantumkan lisensi, sehingga datanya **tidak disalin** ke sini).
 - Proyek independen; tidak berafiliasi dengan Pemprov DKI Jakarta, Bina Marga, atau Jasa Marga.

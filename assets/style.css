@@ -10,6 +10,7 @@
   --lengang: #34e5c0;
   --lancar: #ffc857;
   --padat: #ff4d6d;
+  --belum: #8fb4ff;
   --radius: 16px;
   --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 }
@@ -100,6 +101,12 @@ footer { margin-top: 22px; font-size: 12px; color: var(--muted); }
 footer p { margin: 6px 0; }
 
 /* ---------- MARKER ---------- */
+.far .mk b { display: none; }
+.search { width: 100%; box-sizing: border-box; margin: 8px 0 4px; padding: 8px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.05); color: inherit; font: inherit; }
+.search:focus { outline: 2px solid var(--lengang); outline-offset: 1px; }
+dialog#camDlg { width: min(94vw, 420px); padding: 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,.18); background: #0d1730; color: #e8f0ff; }
+dialog#camDlg::backdrop { background: rgba(2,6,16,.7); }
+.dlg-x { position: absolute; top: 6px; right: 10px; background: none; border: 0; color: inherit; font-size: 26px; cursor: pointer; line-height: 1; }
 .mk { position: relative; width: 22px; height: 22px; }
 .mk i { position: absolute; inset: 5px; border-radius: 50%; background: var(--c); box-shadow: 0 0 14px var(--c), 0 0 2px #fff inset; }
 .mk b { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--c); animation: pulse 2s ease-out infinite; }
