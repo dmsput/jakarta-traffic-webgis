@@ -2,7 +2,7 @@
 (function () {
   var COLORS = { lengang: "#34e5c0", lancar: "#ffc857", padat: "#ff4d6d" };
   var LABEL = { lengang: "Lengang", lancar: "Lancar", padat: "Padat" };
-  var ACC = { landmark: "±300 m (landmark)", kelurahan: "±2 km (kelurahan)", koridor: "±3 km (koridor)" };
+  var ACC = { landmark: "±300 m (landmark)", kelurahan: "±2 km (kelurahan)", koridor: "±3 km (koridor)", ruas: "±1 km (di jalan tol, KM diperkirakan)" };
   var SEED_IDX = { lengang: 18, lancar: 50, padat: 82 };
 
   var st = window.STATIONS.map(function (s) { return Object.assign({}, s, { base: s.status, idx: SEED_IDX[s.status], hist: [], cnt: null }); });

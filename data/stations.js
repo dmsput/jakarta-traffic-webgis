@@ -5,11 +5,12 @@
  * landmark terdekat, jadi hanya PERKIRAAN. coord: null = belum dipetakan.
  * sourceUrl: halaman live RESMI Bina Marga untuk ruas tersebut (hanya tautan keluar; tidak ada stream yang disematkan).
  * stream: URL HLS publik dari server operator tol, diputar langsung di browser pengunjung HANYA saat titik diklik (tanpa proxy/rekam).
- * accuracy: "landmark" (±300 m) | "kelurahan" (±2 km) | "koridor" (±3 km)
+ * accuracy: "landmark" (±300 m) | "kelurahan" (±2 km) | "koridor" (±3 km) | "ruas" (±1 km, di atas garis jalan tol OSM; posisi KM diperkirakan)
  * Batch ketiga (40 kamera cadangan; 2 kamera Akses Legok sengaja tidak dimasukkan karena stream-nya tidak stabil): label A/B mengikuti TEKS PADA VIDEO; label halaman Bina Marga untuk KM 12+750 s/d 16+650 dan Akses Legok
- * tertukar dibanding teks pada video. Posisi 'koridor' = interpolasi KM antara Rawa Buntu (KM 12+900) dan Legok (KM 22+200); pasangan A/B digeser ~30 m agar keduanya bisa diklik.
- * Batch kedua (12 kamera, 22 Des 2026): dipilih dari daftar kandidat (sudut pandang A + beberapa B). Posisi bertanda "koridor"
- * diperkirakan dengan interpolasi menurut KM di antara dua jangkar OSM; bertanda "kelurahan" memakai titik tengah wilayah. Bukan koordinat kamera.
+ * tertukar dibanding teks pada video. Posisi 'ruas' (Tol Dalam Kota, Serpong-Balaraja, Depok-Antasari) = jarak sepanjang garis tengah jalan tol OSM, dihitung dari KM ujung ruas
+ * (Tol Dalam Kota: ujung timur = KM 28+600; Serpong-Balaraja: ujung timur = KM 12+600; Depok-Antasari: KM 0 = ujung utara). Titik acuan KM ini ASUMSI; pasangan A/B digeser ~30 m agar keduanya bisa diklik.
+ * Batch kedua (12 kamera, 22 Des 2026): dipilih dari daftar kandidat (sudut pandang A + beberapa B). Posisi bertanda "kelurahan" memakai
+ * titik tengah wilayah. Posisi awal batch ini sempat diinterpolasi lurus antar-jangkar dan meleset sampai 3,8 km (mis. ke permukiman); sudah dihitung ulang sepanjang jalan tol. Bukan koordinat kamera.
  */
 window.STATIONS = [
   {
@@ -71,8 +72,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.1958, 106.9401],
-    accuracy: "koridor",
+    coord: [-6.1830, 106.9321],
+    accuracy: "ruas",
     note: "Sangat lengang; pandangan sepanjang sumbu jalan dari overpass, dua arah terlihat."
   },
   {
@@ -84,8 +85,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.1775, 106.9162],
-    accuracy: "koridor",
+    coord: [-6.1697, 106.9177],
+    accuracy: "ruas",
     note: "Lengang; satu truk di lajur kiri. Dua arah terlihat dari overpass."
   },
   {
@@ -97,8 +98,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.1713, 106.9081],
-    accuracy: "koridor",
+    coord: [-6.1642, 106.9113],
+    accuracy: "ruas",
     note: "Lengang; kendaraan sangat sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -110,8 +111,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.1683, 106.9042],
-    accuracy: "koridor",
+    coord: [-6.1619, 106.9076],
+    accuracy: "ruas",
     note: "Lengang; ruas layang tanpa kendaraan pada frame pengamatan."
   },
   {
@@ -123,8 +124,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.1861, 106.9274],
-    accuracy: "koridor",
+    coord: [-6.1821, 106.9183],
+    accuracy: "ruas",
     note: "Lengang; ruas layang tanpa kendaraan pada frame pengamatan."
   },
   {
@@ -149,8 +150,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3149, 106.6762],
-    accuracy: "koridor",
+    coord: [-6.3122, 106.6782],
+    accuracy: "ruas",
     note: "Lengang; satu mobil pada frame."
   },
   {
@@ -162,8 +163,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3147, 106.6762],
-    accuracy: "koridor",
+    coord: [-6.3119, 106.6782],
+    accuracy: "ruas",
     note: "Lengang; satu truk pada frame."
   },
   {
@@ -201,8 +202,8 @@ window.STATIONS = [
     resolution: [1280, 720],
     status: "lancar",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3031, 106.8089],
-    accuracy: "koridor",
+    coord: [-6.3090, 106.8035],
+    accuracy: "ruas",
     note: "Tiga lajur; van dan truk bergerak lancar."
   },
   {
@@ -214,8 +215,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lancar",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.338, 106.7996],
-    accuracy: "koridor",
+    coord: [-6.3463, 106.7941],
+    accuracy: "ruas",
     note: "Dua arah dari overpass; kendaraan sedikit hingga sedang."
   },
   {
@@ -240,8 +241,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3142, 106.6729],
-    accuracy: "koridor",
+    coord: [-6.3123, 106.6756],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -253,8 +254,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3145, 106.6729],
-    accuracy: "koridor",
+    coord: [-6.3126, 106.6756],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -266,8 +267,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3135, 106.6675],
-    accuracy: "koridor",
+    coord: [-6.3101, 106.6718],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -279,8 +280,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3138, 106.6675],
-    accuracy: "koridor",
+    coord: [-6.3104, 106.6718],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -292,8 +293,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3129, 106.662],
-    accuracy: "koridor",
+    coord: [-6.3063, 106.6694],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -305,8 +306,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3132, 106.662],
-    accuracy: "koridor",
+    coord: [-6.3066, 106.6694],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -318,8 +319,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3122, 106.6566],
-    accuracy: "koridor",
+    coord: [-6.3046, 106.6653],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -331,8 +332,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3125, 106.6566],
-    accuracy: "koridor",
+    coord: [-6.3049, 106.6653],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -344,8 +345,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3115, 106.6511],
-    accuracy: "koridor",
+    coord: [-6.3041, 106.6608],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -357,8 +358,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3118, 106.6511],
-    accuracy: "koridor",
+    coord: [-6.3044, 106.6608],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -370,8 +371,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3109, 106.6462],
-    accuracy: "koridor",
+    coord: [-6.3037, 106.6568],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -383,8 +384,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3112, 106.6462],
-    accuracy: "koridor",
+    coord: [-6.3040, 106.6568],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -396,8 +397,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3103, 106.6413],
-    accuracy: "koridor",
+    coord: [-6.3041, 106.6527],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -409,8 +410,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3106, 106.6413],
-    accuracy: "koridor",
+    coord: [-6.3044, 106.6527],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -422,8 +423,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3096, 106.6353],
-    accuracy: "koridor",
+    coord: [-6.3049, 106.6478],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -435,8 +436,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3099, 106.6353],
-    accuracy: "koridor",
+    coord: [-6.3052, 106.6478],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -448,8 +449,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3148, 106.6778],
-    accuracy: "koridor",
+    coord: [-6.3113, 106.6795],
+    accuracy: "ruas",
     note: "Lengang; lensa mata ikan bundar (tepi gambar melengkung), kendaraan terlihat kecil dan jauh."
   },
   {
@@ -461,8 +462,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3092, 106.6298],
-    accuracy: "koridor",
+    coord: [-6.3069, 106.6436],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -474,8 +475,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3089, 106.6298],
-    accuracy: "koridor",
+    coord: [-6.3066, 106.6436],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -487,8 +488,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3085, 106.6238],
-    accuracy: "koridor",
+    coord: [-6.3098, 106.6397],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -500,8 +501,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3082, 106.6238],
-    accuracy: "koridor",
+    coord: [-6.3095, 106.6397],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -513,8 +514,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3079, 106.6189],
-    accuracy: "koridor",
+    coord: [-6.3125, 106.6366],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -526,8 +527,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3076, 106.6189],
-    accuracy: "koridor",
+    coord: [-6.3122, 106.6366],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -539,8 +540,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3072, 106.6129],
-    accuracy: "koridor",
+    coord: [-6.3156, 106.6327],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -552,8 +553,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3069, 106.6129],
-    accuracy: "koridor",
+    coord: [-6.3153, 106.6327],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -565,8 +566,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3065, 106.6074],
-    accuracy: "koridor",
+    coord: [-6.3174, 106.6288],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -578,8 +579,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3062, 106.6074],
-    accuracy: "koridor",
+    coord: [-6.3171, 106.6288],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -591,8 +592,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.306, 106.6031],
-    accuracy: "koridor",
+    coord: [-6.3182, 106.6253],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -604,8 +605,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3057, 106.6031],
-    accuracy: "koridor",
+    coord: [-6.3179, 106.6253],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -617,8 +618,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3052, 106.5965],
-    accuracy: "koridor",
+    coord: [-6.3193, 106.6200],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -630,8 +631,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3049, 106.5965],
-    accuracy: "koridor",
+    coord: [-6.3190, 106.6200],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -643,8 +644,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3045, 106.5911],
-    accuracy: "koridor",
+    coord: [-6.3198, 106.6155],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -656,8 +657,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3042, 106.5911],
-    accuracy: "koridor",
+    coord: [-6.3195, 106.6155],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -669,8 +670,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3038, 106.5856],
-    accuracy: "koridor",
+    coord: [-6.3202, 106.6110],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -682,8 +683,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3035, 106.5856],
-    accuracy: "koridor",
+    coord: [-6.3199, 106.6110],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -695,8 +696,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3032, 106.5807],
-    accuracy: "koridor",
+    coord: [-6.3211, 106.6070],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -708,8 +709,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3029, 106.5807],
-    accuracy: "koridor",
+    coord: [-6.3208, 106.6070],
+    accuracy: "ruas",
     note: "Lengang saat pengamatan; jalan baru dengan lalu lintas sedikit, sudut sejajar sumbu jalan."
   },
   {
@@ -721,8 +722,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3025, 106.5762],
-    accuracy: "kelurahan",
+    coord: [-6.3216, 106.6048],
+    accuracy: "ruas",
     note: "Lengang; jalur ramp Legok, lalu lintas sangat sedikit pada frame."
   },
   {
@@ -734,8 +735,8 @@ window.STATIONS = [
     resolution: [1920, 1080],
     status: "lengang",
     observedAt: "22 Des 2026, sekitar 12:00 WIB",
-    coord: [-6.3022, 106.5762],
-    accuracy: "kelurahan",
+    coord: [-6.3213, 106.6048],
+    accuracy: "ruas",
     note: "Lengang; jalur ramp Legok, lalu lintas sangat sedikit pada frame."
   }
 ];

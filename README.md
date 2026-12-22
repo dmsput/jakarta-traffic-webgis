@@ -27,8 +27,10 @@ lalu kunjungi <http://127.0.0.1:8765/>.
 ## Data dan batasan
 
 - **Koordinat adalah perkiraan.** Dicari dari nama landmark terdekat lewat OpenStreetMap Nominatim; tingkat akurasi tertera di popup.
-  Untuk 52 kamera tambahan (Tol Dalam Kota, Serpong–Balaraja, Depok–Antasari, dan lainnya), posisi tingkat "koridor" (±3 km) diinterpolasi menurut nomor KM di antara dua titik jangkar OSM, dan tingkat "kelurahan"
-  memakai titik tengah wilayah, jadi penanda bisa meleset dari lokasi kamera sebenarnya. Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
+  Untuk 48 kamera di Tol Dalam Kota, Serpong–Balaraja, dan Depok–Antasari, posisi dihitung sepanjang garis tengah jalan tol dari OpenStreetMap menurut nomor KM (tingkat "ruas", ±1 km).
+  Ini bergantung pada asumsi KM ujung ruas (Tol Dalam Kota: ujung timur KM 28+600; Serpong–Balaraja: ujung timur KM 12+600; Depok–Antasari: KM 0 di Antasari), jadi penanda ada di jalan tol
+  tetapi bisa meleset sepanjang jalan. Posisi awal yang diinterpolasi lurus sempat meleset sampai 3,8 km dan sudah dikoreksi. Kamera tingkat "kelurahan" memakai titik tengah wilayah.
+  Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
   Label arah A/B mengikuti teks yang tertera pada video; di halaman Bina Marga label itu tertukar untuk sebagian kamera (KM 12+750 sampai 16+650).
 - **Repositori memuat URL HLS publik untuk 54 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
   hanya saat titik diklik; tidak ada proxy, penyalinan, atau perekaman. Konsekuensinya pelat nomor pada video bisa terlihat, sama seperti di situs resmi.
