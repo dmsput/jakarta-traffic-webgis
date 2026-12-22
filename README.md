@@ -14,6 +14,7 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | `index.html` | Halaman dashboard (hero skyline, KPI, peta, daftar kamera) |
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
 | `assets/app.js` | Peta Leaflet, penanda, pemutar live (popup atau dialog), filter, pencarian, mode simulasi |
+| `tools/` | Skrip pembangun posisi kamera dari nama gerbang/simpang susun dan KM (Python, lihat `tools/README.md`) |
 | `data/stations.js` | 332 kamera live: 56 dinilai manual, 276 belum dinilai (214 berpenanda di peta, sisanya diputar dari daftar) |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:

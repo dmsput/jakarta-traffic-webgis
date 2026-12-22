@@ -11,3 +11,7 @@ venv/
 __pycache__/
 .env
 .claude/
+
+# Keluaran/unduhan skrip tools/ (data OSM berlisensi ODbL; unduh sendiri dengan tools/fetch_osm.py)
+tools/cache/
+tools/out/

@@ -32,7 +32,7 @@ Setiap entri punya `id, stream, sourceUrl, src, name, corridor, resolution, stat
 | `kelurahan` | Titik tengah wilayah, ±2 km |
 | `koridor` | Interpolasi antar titik jangkar, ±3 km (tidak dipakai lagi) |
 
-- **Bagaimana posisi dibuat.** Sumber (Bina Marga, JakCCTV) tidak menyediakan koordinat. Nama kamera memuat gerbang tol, simpang susun, dan nomor KM. Nama itu dicocokkan ke `barrier=toll_booth` dan `highway=motorway_junction` di OpenStreetMap (lewat Overpass), lalu kamera disebar di antara dua simpang susun menurut KM. OSM tidak punya penanda KM, jadi hasilnya tetap perkiraan.
+- **Bagaimana posisi dibuat** (skrip ada di [`tools/`](tools/README.md)). Sumber (Bina Marga, JakCCTV) tidak menyediakan koordinat. Nama kamera memuat gerbang tol, simpang susun, dan nomor KM. Nama itu dicocokkan ke `barrier=toll_booth` dan `highway=motorway_junction` di OpenStreetMap (lewat Overpass), lalu kamera disebar di antara dua simpang susun menurut KM. OSM tidak punya penanda KM, jadi hasilnya tetap perkiraan.
 - **Pelajaran.** Jangan interpolasi garis lurus antar titik tengah wilayah: penanda pernah meleset sampai 3,8 km ke permukiman. Hitung sepanjang geometri jalan. Bounding box hasil Nominatim untuk sebuah jalan hanyalah satu potongan jalan, bukan panjangnya.
 - **Label arah A/B** mengikuti teks pada video, yang tidak selalu sama dengan label di halaman sumber.
 - **URL stream bisa mati atau berubah kapan saja.** Uji ulang sebelum mempercayainya. Saat menguji banyak stream beruntun di browser, koneksi ke satu host bisa menggantung dan membuat stream sehat tampak gagal; muat ulang sebelum menyimpulkan rusak.

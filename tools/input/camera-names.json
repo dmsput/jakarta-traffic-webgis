@@ -1,0 +1,1266 @@
+{
+"_catatan": "Nama kamera pada sumber (Bina Marga, JakCCTV) yang dipakai membangun posisi. Tanpa URL stream. Hanya kamera yang hidup+live pada uji 22 Des 2026 dan dalam cakupan proyek.",
+"binamarga": [
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "22+670"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "28+600"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "26+800"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "27+100"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "GERBANG TOL CAKUNG"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "25+540"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "24+150"
+},
+{
+"corridor": "6 TOL DALAM KOTA (KELAPA GADING-PULO GEBANG)",
+"name": "23+150"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 58+400 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 59+000 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 60+000A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT KB BAWANG"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT SEMPER II"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT KOJA BARAT"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT KOJA DIRECT"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 64+100 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 60+800 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 67+200 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 61+400 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 59+400 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 65+000 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 59+000 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 59+400 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 61+400 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 58+400 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT KOJA TIMUR"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP GT SEMPER I"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 66+400"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 65+000 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 62+450 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 64+100 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 60+000 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 67+200 B"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 66+500 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 63+000 A"
+},
+{
+"corridor": "AKSES TANJUNG PRIOK",
+"name": "ATP KM 63+000 B"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 00+100 SENTUL BRT - TN BARU"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 00+900 SENTUL BRT - TN BARU"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 02+700 SENTUL BRT - TN BARU"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 02+700 TN BARU - KD HALANG"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 03+400 TN BARU - KD HALANG"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 03+400 KD HALANG - KD BADAK"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 07+200 KD BADAK - SIMPANG YASMIN"
+},
+{
+"corridor": "BORR (SENTUL BARAT-SIMPANG YASMIN)",
+"name": "BORR KM 10+600 SIMPANG YASMIN - KAYUMANIS"
+},
+{
+"corridor": "CAWANG-TJ PRIOK-ANCOL TIMUR-JEMBATAN TIGA/PLUIT",
+"name": "Interchange Pluit KM 24+800"
+},
+{
+"corridor": "CAWANG-TJ PRIOK-ANCOL TIMUR-JEMBATAN TIGA/PLUIT",
+"name": "Interchange Priok KM 13+200"
+},
+{
+"corridor": "CAWANG-TJ PRIOK-ANCOL TIMUR-JEMBATAN TIGA/PLUIT",
+"name": "Interchange Cawang KM 00+400"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 10+600 SLIPI - SS TOMANG"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 19+000 ANGKE - SS PLUIT"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 18+200 JELAMBAR - ANGKE"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 17+000 JELAMBAR - ANGKE"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 16+100 TJ DUREN - JELAMBAR"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 14+000 TJ DUREN - JELAMBAR"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 14+000 SS TOMANG - TJ DUREN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 13+200 SS TOMANG - TJ DUREN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 13+200 SLIPI - SS TOMANG"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 12+000 SLIPI - SS TOMANG"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 12+000 PEJOMPONGAN - SLIPI"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 11+000 SLIPI - SS TOMANG"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 11+000 PEJOMPONGAN - SLIPI"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 00+400 | CAWANG-CILILITAN SS CAWANG - TEBET"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 10+600 PEJOMPONGAN - SLIPI"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 10+100 SENAYAN - PEJOMPONGAN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 07+000 KUNINGAN - SEMANGGI"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 06+000 PANCORAN - KUNINGAN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 05+400 B PANCORAN - KUNINGAN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 05+400 A PANCORAN - KUNINGAN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 03+800 TEBET - PANCORAN"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 02+100 SS CAWANG - TEBET"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 00+700 SS CAWANG - TEBET"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 00+400 A SS CAWANG - TEBET"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 00+400 B SS CAWANG - TEBET"
+},
+{
+"corridor": "DALAM KOTA",
+"name": "JTC KM 00+400 | HALIM SS CAWANG - TEBET"
+},
+{
+"corridor": "DEPOK-ANTASARI",
+"name": "KM 8+600 B"
+},
+{
+"corridor": "DEPOK-ANTASARI",
+"name": "KM 6+100 A"
+},
+{
+"corridor": "DEPOK-ANTASARI",
+"name": "Km 1 + 600 B"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 16+400 SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 15+500 | B SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 45+000B CIAWI - GADOG"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI BOGOR EXIT SS BOGOR - BOGOR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 38+400 | B SENTUL SEL - SS BOGOR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 30+400 | B CITEREUP - SENTUL UTR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 24+000B | SS GUNUNG PUTRI CIMANGGIS - GUNUNG PUTRI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 19+600 | B CIMANGGIS - GUNUNG PUTRI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 19+600 | B SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 18+400 CIMANGGIS - GUNUNG PUTRI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 18+400 SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 17+500 CIMANGGIS - GUNUNG PUTRI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 17+500 SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 16+400 | JPO RAFLES HILLS SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 04+500 | B CILILITAN - TM MINI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 15+000 | A SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 14+500B SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 14+000 | TUNNEL CBBR EXIT SS CIBUBUR - CIMANGGIS"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 13+150 | B CIBUBUR - SS CIBUBUR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 12+150 PS REBO - CIBUBUR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 10+350 | B PS REBO - CIBUBUR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 09+200 | B PS REBO - CIBUBUR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 08+000 | B PS REBO - CIBUBUR"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 07+000 | B TM MINI - SS TM MINI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 06+000 TM MINI - SS TM MINI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 05+500 | B TM MINI - SS TM MINI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 05+000 | B TM MINI - SS TM MINI"
+},
+{
+"corridor": "JAKARTA-BOGOR-CIAWI",
+"name": "JAGORAWI KM 05+000 | B CILILITAN - TM MINI"
+},
+{
+"corridor": "JAKARTA-CIKAMPEK",
+"name": "CIKAMPEK KM 04+000 HALIM - JATIWARINGIN"
+},
+{
+"corridor": "JAKARTA-CIKAMPEK",
+"name": "CIKAMPEK KM 03+000 HALIM - JATIWARINGIN"
+},
+{
+"corridor": "JAKARTA-CIKAMPEK",
+"name": "CIKAMPEK KM 03+000 SS CAWANG - HALIM"
+},
+{
+"corridor": "JAKARTA-CIKAMPEK",
+"name": "CIKAMPEK KM 01+000 SS CAWANG - HALIM"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 00+600 SS TOMANG - KEBON JERUK"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 04+600 KEBON JERUK - MERUYA"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER GT. MERUYA 2 KEBON JERUK - MERUYA"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER GT. MERUYA 2 MERUYA - SS KEMBANGAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 07+200 KEBON JERUK - MERUYA"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 07+200 MERUYA - SS KEMBANGAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 10+600 SS KEMBANGAN - KR TENGAH"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 10+600 KR TENGAH - KUNCIRAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 11+600 KR TENGAH - KUNCIRAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 13+600 KR TENGAH - KUNCIRAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 15+500 KR TENGAH - KUNCIRAN"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 17+600 KUNCIRAN - TANGERANG"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 17+600 TANGERANG - KARAWACI"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 19+300 TANGERANG - KARAWACI"
+},
+{
+"corridor": "JAKARTA-TANGERANG",
+"name": "JANGER KM 25+500 KARAWACI - BITUNG"
+},
+{
+"corridor": "JORR 2 (KUNCIRAN-CENGKARENG)",
+"name": "JKC KM 01+300 SS BENDA - GT BENDA UTM"
+},
+{
+"corridor": "JORR 2 (KUNCIRAN-CENGKARENG)",
+"name": "JKC GT Benda arah Kunciran B SS BENDA - GT BENDA UTM"
+},
+{
+"corridor": "JORR 2 (KUNCIRAN-CENGKARENG)",
+"name": "JKC GT Benda arah Kunciran A SS BENDA - GT BENDA UTM"
+},
+{
+"corridor": "JORR 2 (KUNCIRAN-CENGKARENG)",
+"name": "JKC KM 07+000 GT BENDA UTM - T TINGGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-CINERE)",
+"name": "CSJ KM 27+200 SS SERPONG - PAMULANG"
+},
+{
+"corridor": "JORR 2 (SERPONG-CINERE)",
+"name": "CSJ TL PAMULANG SS SERPONG - PAMULANG"
+},
+{
+"corridor": "JORR 2 (SERPONG-CINERE)",
+"name": "CSJ KM 33+000 SS SERPONG - PAMULANG"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 25+500 PARIGI - SERPONG"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 14+000 SS KUNCIRAN - PARIGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 14+200 SS KUNCIRAN - PARIGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 16+200 SS KUNCIRAN - PARIGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 18+200 SS KUNCIRAN - PARIGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 19+200 SS KUNCIRAN - PARIGI"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 22+200 PARIGI - SERPONG"
+},
+{
+"corridor": "JORR 2 (SERPONG-KUNCIRAN)",
+"name": "(MTN) KM 23+200 PARIGI - SERPONG"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 51+000 PULO GEBANG - CAKUNG"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 52+000 PULO GEBANG - CAKUNG"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 53+000 PULO GEBANG - CAKUNG"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 54+000 PULO GEBANG - CAKUNG"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 54+000 CAKUNG - ROROTAN"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 55+500 CAKUNG - ROROTAN"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 56+500 CAKUNG - ROROTAN"
+},
+{
+"corridor": "JORR E (BAMBU APUS-ROROTAN)",
+"name": "JORR E KM 57+000 CAKUNG - ROROTAN"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT FATMAWATI 2"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 24+450"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Ragunan B"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Tanah Merdeka B"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 29+650"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT LENTENG AGUNG 2"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Ragunan A"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 21+300"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 30+900"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 27+800"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT PASAR REBO"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT KP RAMBUTAN"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 32+750"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Ampera B"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 27+250"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Ranco A"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT AMPERA 1"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT DUKUH 1"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 28+000"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 28+350"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 31+300"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 29+000"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 24+000"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 20+300"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 21+800"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 20+800"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 23+600"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 25+950"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 23+000"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 30+300"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Ampera A"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Pasar Rebo A"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 26+450"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 24+900"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT AMPERA 2"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS Tunnel Pasar Rebo B"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 22+400"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 23+200"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 19+850"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 25+200"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT GEDONG 2"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS GT LENTENG 1"
+},
+{
+"corridor": "JORR S",
+"name": "JORRS KM 31+650"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 4+380 B"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 7+950 B"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 3+415 A"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 4+900 B"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 0+500 B"
+},
+{
+"corridor": "JORR W1",
+"name": "KM 3+415 B"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 00+100 BINTARO VDUCT - SS ULUJAMI"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 00+100 SS ULUJAMI - VETERAN"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 02+800 PD RANJI - BINTARO VDUCT"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 02+800 BINTARO VDUCT - SS ULUJAMI"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji Arah Serpong SS SERPONG - PD RANJI"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji Arah Serpong PD RANJI - BINTARO VDUCT"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji Arah Jakarta SS SERPONG - PD RANJI"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji Arah Jakarta PD RANJI - BINTARO VDUCT"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji A SS SERPONG - PD RANJI"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S GT Pondok Ranji A PD RANJI - BINTARO VDUCT"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 17+000 SS ULUJAMI - VETERAN"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 17+000 VETERAN - PD PINANG"
+},
+{
+"corridor": "JORR W2S (PONDOK RANJI-ULUJAMI-PONDOK PINANG)",
+"name": "JORR W2S KM 18+800 VETERAN - PD PINANG"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U AKSES ROAD KM 08 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U IC KM 08 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM 08+400 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM 08+890 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM.09+000 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U POOL DEREK A MERUYA SEL - JOGLO"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM 10+000 SS KEMBANGAN - MERUYA SEL"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U OFF RAMPP JOGLO 1 MERUYA SEL - JOGLO"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM.13+000 JOGLO - CILEDUG"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM.15+800 CILEDUG - SS ULUJAMI"
+},
+{
+"corridor": "JORR W2U (ULUJAMI-KEMBANGAN)",
+"name": "JORR W2U KM.16+000 CILEDUG - SS ULUJAMI"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 28+200 A SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 32+000 CENGKARENG - BENDA"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 32+000 SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO GT CENGKARENG LAJUR CENGKARENG - BENDA"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO GT CENGKARENG LAJUR SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 30+650 CENGKARENG - BENDA"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 30+650 SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 30+200 CENGKARENG - BENDA"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 30+200 SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 29+050 SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 20+500 SS PLUIT - KAPUK"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 28+200 | B SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 27+200 | A SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 26+800 SS KAMAL - CENGKARENG"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 24+000 | B KAPUK - SS KAMAL"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 24+000 | A KAPUK - SS KAMAL"
+},
+{
+"corridor": "SEDYATMO",
+"name": "SEDYATMO KM 23+200 KAPUK - SS KAMAL"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "19+600 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT BSD Timur 2"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "14+700 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "15+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "15+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "15+650 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "15+650 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "16+100 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "16+100 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "16+650 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "16+650 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "17+150 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "18+150 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "18+150 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "19+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "19+600 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT BSD Barat 1"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT BSD Timur 1"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Jalan Akses On Ramp BSD Timur 1 On Ramp"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "20+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "21+650 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "18+700 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "18+700 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "20+700 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "20+700 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "22+150 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "17+700 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "17+150 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT Legok 2"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Ramp Legok 0+700"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Ramp Legok 0+500 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT Legok 1"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT BSD Utama 2"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "GT BSD Utama 1"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Akses Legok 0+000"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "22+150 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Ramp Legok 0+500 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Jalan Akses On Ramp BSD Barat 1 On Ramp"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "21+650 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "21+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "21+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "12+750 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "17+700 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Akses Legok 0+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "Akses Legok 0+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "20+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "12+900 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "12+900 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "13+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "13+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "13+700 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "13+700 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "14+200 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "14+200 B"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "14+700 A"
+},
+{
+"corridor": "SERPONG - BALARAJA SEKSI 1",
+"name": "19+200 A"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Sertim Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Balaraja Barat Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Cikupa Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Cikupa Entrance"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "KM 96+500 B"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "KM 29+700 B"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Balaraja Timur Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Merak Entrance"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Balaraja Barat Entrance"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "KM 94+800 B"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "KM 94+800 A"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Merak Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Balaraja Timur Entrance"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Ciltim Exit"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Ciltim Entrance"
+},
+{
+"corridor": "TANGERANG-MERAK",
+"name": "Sertim Entrance"
+}
+],
+"jakcctv": [
+"JKB SATPOL PP SIMPANG JL. LETJEN. S. PARMAN C07",
+"JKB SATPOL PP SIMPANG JL. LETJEN. S. PARMAN C08",
+"JKP DBM FLYOVER LADOKGI C01",
+"JKP DISHUB JL. MH. THAMRIN C01",
+"JKP POLDA JL. GERBANG PEMUDA C02",
+"JKP POLDA JL. GERBANG PEMUDA C03",
+"JKP POLDA JL. JEND. GATOT SUBROTO C13",
+"JKP POLDA JL. JEND. GATOT SUBROTO C14",
+"JKP POLDA JL. TENTARA PELAJAR C04",
+"JKP POLDA JPO JL. GATOT SUBROTO 7",
+"JKP POLRI UOB PLAZA C01",
+"JKP SATPOL PP JL. GERBANG PEMUDA C04",
+"JKP SATPOL PP JL. JEND. GATOT SUBROTO C11",
+"JKP SATPOL PP SIMPANG JL. MH. THAMRIN C08",
+"JKP SATPOL PP SIMPANG JL. MH. THAMRIN C09",
+"JKP SATPOLPP JL. MH. THAMRIN C02",
+"Jl. Jati Baru Raya-C02",
+"Jl. KH. Mas Mansyur-C02",
+"Jl. Sultan Agung-C03",
+"Kebon Melati 010",
+"Pasar Tanah Abang-C02",
+"Senayan 018",
+"Simpang Jl Nurdin Raya C01",
+"Simpang Jl. Panglima Polim-C01",
+"Simpang Jl. Sultan Agung-C01",
+"Simpang Jl. Sultan Agung-C02",
+"Taman Literasi-C01"
+]
+}
