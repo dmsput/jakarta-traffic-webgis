@@ -36,23 +36,63 @@
     var h = '<div class="pop" style="--c:' + COLORS[s.status] + '"><h3>' + esc(s.name) + "</h3>" +
       '<div class="k">' + esc(s.corridor) + "</div>" +
       '<div style="margin:8px 0"><span class="pill">' + LABEL[s.status] + "</span>" + (sim ? ' <span class="simtag">simulasi</span>' : "") + "</div>";
+    if (!sim && s.stream) {
+      h += '<div class="cam" data-id="' + esc(s.id) + '"><video muted playsinline autoplay disablePictureInPicture ' +
+        'controlslist="nodownload noplaybackrate" aria-label="Siaran langsung ' + esc(s.name) + '"></video>' +
+        '<div class="cam-msg" role="status">Menghubungkan ke kamera…</div><span class="cam-live">LIVE</span></div>' +
+        '<div class="k" style="font-size:11px;margin:4px 0 8px">Disiarkan langsung dari server operator tol; tidak direkam di situs ini.</div>';
+    }
     if (sim && s.cnt) {
       h += '<div><span class="k">Indeks kepadatan:</span> ' + Math.round(s.idx) + "/100</div>" +
         '<div><span class="k">Kendaraan/menit:</span> ' + s.cnt.total + " (mobil " + s.cnt.car + ", truk " + s.cnt.truck + ", bus " + s.cnt.bus + ")</div>";
     } else {
       h += "<div>" + esc(s.note) + "</div>";
     }
-    h += '<div class="k" style="margin-top:6px">Resolusi ' + resText(s.resolution) + "<br>" + (sim ? "Angka kepadatan: SIMULASI acak" : "Diamati " + esc(s.observedAt)) + "<br>Posisi: " + (s.accuracy ? ACC[s.accuracy] : "belum dipetakan") + "</div></div>";
+    h += '<div class="k" style="margin-top:6px">Resolusi ' + resText(s.resolution) + "<br>" + (sim ? "Angka kepadatan: SIMULASI acak" : "Diamati " + esc(s.observedAt)) + "<br>Posisi: " + (s.accuracy ? ACC[s.accuracy] : "belum dipetakan") + "</div>" +
+      (s.sourceUrl ? '<a class="live" href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Lihat live di Bina Marga ↗</a>' +
+        '<div class="k" style="font-size:11px;margin-top:4px">Halaman resmi; pilih kamera pada ruas ini.</div>' : "") + "</div>";
     return h;
   }
 
   var bounds = [];
   st.forEach(function (s) {
     if (!s.coord) return;
-    var m = L.marker(s.coord, { icon: icon(s), title: s.name, keyboard: true }).addTo(map).bindPopup(function () { return popup(s); });
+    var m = L.marker(s.coord, { icon: icon(s), title: s.name, keyboard: true }).addTo(map).bindPopup(function () { return popup(s); }, { minWidth: 288, maxWidth: 320, maxHeight: 400, autoPanPadding: [24, 24] });
     markers[s.id] = m; bounds.push(s.coord);
   });
   map.fitBounds(bounds, { padding: [48, 48], maxZoom: 12 });
+
+  /* ---------- PEMUTAR LIVE (hanya saat popup terbuka; satu stream pada satu waktu) ---------- */
+  var cam = { hls: null, el: null, timer: null };
+  function stopCam() {
+    clearTimeout(cam.timer);
+    if (cam.hls) { cam.hls.destroy(); cam.hls = null; }
+    if (cam.el) { cam.el.pause(); cam.el.removeAttribute("src"); cam.el.load(); cam.el = null; }
+  }
+  function startCam(root) {
+    var box = root && root.querySelector(".cam"); if (!box) return;
+    var s = st.filter(function (x) { return x.id === box.dataset.id; })[0]; if (!s || !s.stream) return;
+    var v = box.querySelector("video"), msg = box.querySelector(".cam-msg");
+    stopCam(); cam.el = v;
+    function fail(text) { msg.textContent = text; box.classList.add("err"); stopCam(); }
+    v.addEventListener("playing", function () { box.classList.add("ok"); clearTimeout(cam.timer); }, { once: true });
+    cam.timer = setTimeout(function () { if (!box.classList.contains("ok")) fail("Kamera tidak merespons. Coba lagi nanti."); }, 25000);
+    if (window.Hls && window.Hls.isSupported()) {
+      var h = new window.Hls({ maxBufferLength: 8, capLevelToPlayerSize: true, lowLatencyMode: false });
+      cam.hls = h; h.loadSource(s.stream); h.attachMedia(v);
+      h.on(window.Hls.Events.ERROR, function (_e, d) { if (d.fatal) fail("Stream tidak dapat dimuat (kamera mungkin offline)."); });
+    } else if (v.canPlayType("application/vnd.apple.mpegurl")) {
+      v.src = s.stream; v.addEventListener("error", function () { fail("Stream tidak dapat dimuat (kamera mungkin offline)."); }, { once: true });
+    } else { fail("Browser ini tidak mendukung pemutar HLS."); return; }
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  }
+  map.on("popupopen", function (e) { startCam(e.popup.getElement()); });
+  map.on("popupclose", stopCam);
+  document.addEventListener("visibilitychange", function () {
+    if (!cam.el) return;
+    if (document.hidden) { cam.el.pause(); if (cam.hls) cam.hls.stopLoad(); }
+    else { if (cam.hls) cam.hls.startLoad(); var p = cam.el.play(); if (p && p.catch) p.catch(function () {}); }
+  });
 
   /* ---------- DAFTAR ---------- */
   function spark(s) {
@@ -71,7 +111,8 @@
         (s.coord ? "" : '<span class="tag">belum dipetakan</span>') + ' <span class="simtag">· simulasi</span></div>' + (sim ? spark(s) : "");
       b.addEventListener("click", function () {
         var m = markers[s.id]; if (!m) return;
-        map.flyTo(s.coord, 14, { duration: 0.9 }); m.openPopup();
+        map.once("moveend", function () { m.openPopup(); });
+        map.flyTo(s.coord, 14, { duration: 0.9 });
         document.getElementById("map").scrollIntoView({ block: "nearest", behavior: "smooth" });
       });
       box.appendChild(b);
@@ -103,7 +144,7 @@
     renderList(); refreshMarkers(); kpis();
   }
   document.getElementById("simToggle").addEventListener("change", function (e) {
-    sim = e.target.checked; document.body.classList.toggle("sim", sim);
+    map.closePopup(); sim = e.target.checked; document.body.classList.toggle("sim", sim);
     if (sim) { tick(); timer = setInterval(tick, 2000); }
     else { clearInterval(timer); st.forEach(function (s) { s.status = s.base; s.idx = SEED_IDX[s.base]; s.hist = []; s.cnt = null; }); renderList(); refreshMarkers(); }
     kpis();

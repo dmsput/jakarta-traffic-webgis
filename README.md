@@ -13,7 +13,7 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | :--- | :--- |
 | `index.html` | Halaman dashboard (hero skyline, KPI, peta, daftar kamera) |
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
-| `assets/app.js` | Peta Leaflet, penanda, filter, mode simulasi |
+| `assets/app.js` | Peta Leaflet, penanda, pemutar live di popup, filter, mode simulasi |
 | `data/stations.js` | 6 titik pantau hasil pengamatan manual |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:
@@ -28,7 +28,9 @@ lalu kunjungi <http://127.0.0.1:8765/>.
 
 - **Koordinat adalah perkiraan.** Dicari dari nama landmark terdekat lewat OpenStreetMap Nominatim; tingkat akurasi tertera di popup.
   Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
-- **Repositori ini tidak memuat URL stream CCTV maupun gambar/frame CCTV.** Frame mentah menampakkan pelat nomor, jadi tidak dipublikasikan.
+- **Repositori memuat URL HLS publik untuk 4 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
+  hanya saat titik diklik; tidak ada proxy, penyalinan, atau perekaman. Konsekuensinya pelat nomor pada video bisa terlihat, sama seperti di situs resmi.
+  **Tidak ada gambar/frame CCTV di repositori.** URL bisa berubah atau mati kapan saja (pemutar menampilkan pesan bila gagal).
 - Kamera tol bersumber dari halaman publik Bina Marga (stream dihosting Jasa Marga). Hak atas stream ada pada pemiliknya;
   periksa ketentuan penggunaannya sebelum membuat pipeline otomatis.
 - Daftar kamera dirujuk dari [SkyUnik/CCTV-Jakarta](https://github.com/SkyUnik/CCTV-Jakarta) (repo tersebut tidak mencantumkan lisensi, sehingga datanya **tidak disalin** ke sini).
@@ -45,4 +47,4 @@ lalu kunjungi <http://127.0.0.1:8765/>.
 
 ## Kredit
 
-Peta © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) · [Leaflet](https://leafletjs.com) (BSD-2-Clause).
+Peta © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) · [Leaflet](https://leafletjs.com) (BSD-2-Clause) · [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).

@@ -17,7 +17,7 @@
     <div class="hero-inner">
       <div class="eyebrow">Smart City · Jakarta</div>
       <h1>Jakarta Traffic Vision</h1>
-      <p class="lead">Dashboard WebGIS untuk membaca kepadatan lalu lintas dari CCTV publik. Yang dianalisis hanya <strong>jenis kendaraan dan kepadatan</strong>, tidak pernah identitas kendaraan.</p>
+      <p class="lead">Dashboard WebGIS untuk membaca kepadatan lalu lintas dari CCTV publik. Yang dianalisis hanya <strong>jenis kendaraan dan kepadatan</strong>; sistem ini tidak membaca maupun menyimpan identitas kendaraan. Klik titik pada peta untuk melihat siaran langsungnya.</p>
       <div class="badges">
         <span class="badge">PROTOTIPE</span>
         <span class="badge warn">Pengamatan manual · 22 Des 2026</span>
@@ -33,7 +33,7 @@
       <div class="card kpi cyan"><div class="label">Kamera diuji</div><div class="value" id="kTested">–</div><div class="sub">6 ruas tol berbeda</div></div>
       <div class="card kpi red"><div class="label">Titik padat</div><div class="value" id="kPadat">–</div><div class="sub">saat pengamatan</div></div>
       <div class="card kpi green"><div class="label">Resolusi tertinggi</div><div class="value" id="kRes">–</div><div class="sub">terendah: 480×360</div></div>
-      <div class="card kpi cyan"><div class="label">Identitas kendaraan disimpan</div><div class="value">0</div><div class="sub">tanpa pelat nomor, tanpa frame mentah</div></div>
+      <div class="card kpi cyan"><div class="label">Identitas kendaraan disimpan</div><div class="value">0</div><div class="sub">tanpa pembacaan pelat, tanpa rekaman</div></div>
     </section>
 
     <section class="grid">
@@ -75,20 +75,22 @@
           <li>Hanya <strong>kelas kendaraan</strong> (mobil, truk, bus) dan <strong>kepadatan</strong>.</li>
           <li>Tidak ada pembacaan pelat nomor (ANPR/ALPR).</li>
           <li>Frame diproses di memori lalu dibuang; yang disimpan hanya angka agregat.</li>
-          <li>Repositori ini tidak memuat URL stream maupun gambar CCTV.</li>
+          <li>Siaran live diputar langsung dari server operator tol, hanya saat titik diklik. Situs ini tidak merekam, menyalin, atau menyimpannya. Karena itu pelat pada video bisa terlihat, sama seperti di situs resmi.</li>
         </ul>
       </div>
     </section>
 
     <footer>
       <p><strong>Catatan data.</strong> Status pada peta adalah penilaian visual manusia terhadap satu frame per kamera (22 Des 2026, sekitar 10.55–10.57 WIB), bukan keluaran model. Koordinat adalah perkiraan dari landmark terdekat; dua kamera JORR belum dipetakan.</p>
-      <p>Proyek independen, tidak berafiliasi dengan Pemprov DKI Jakarta, Bina Marga, atau Jasa Marga. Kamera tol bersumber dari halaman publik Bina Marga; hak atas streamnya ada pada pemiliknya.</p>
+      <p>Proyek independen, tidak berafiliasi dengan Pemprov DKI Jakarta, Bina Marga, atau Jasa Marga. Kamera tol bersumber dari halaman publik Bina Marga; stream diputar langsung dari server operator masing-masing (Citra Marga, JTD, KKDM, Hutama Karya) dan hak atasnya ada pada pemiliknya. Pemutar: <a href="https://github.com/video-dev/hls.js">hls.js</a> (Apache-2.0).</p>
       <p>Peta © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Pencarian lokasi: OSM Nominatim (ODbL) · <a href="https://leafletjs.com">Leaflet</a> · Daftar kamera dirujuk dari <a href="https://github.com/SkyUnik/CCTV-Jakarta">SkyUnik/CCTV-Jakarta</a> (tidak disalin).</p>
     </footer>
   </main>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js"
+          integrity="sha384-OYXwUsBNRex9vwWB4Qxhv5BJQXmysScivKT6Q/AC3xiCOcczxtUcVMrTZ4DbM7M2" crossorigin="anonymous"></script>
   <script src="data/stations.js"></script>
   <script src="assets/skyline.js"></script>
   <script src="assets/app.js"></script>
