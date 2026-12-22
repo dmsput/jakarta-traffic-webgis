@@ -18,6 +18,11 @@
     document.getElementById("kPadat").textContent = st.filter(function (s) { return s.status === "padat"; }).length;
     var maxH = Math.max.apply(null, st.map(function (s) { return s.resolution[1]; }));
     document.getElementById("kRes").textContent = maxH + "p";
+    // teks pendamping dihitung dari data, bukan ditulis mati
+    var corridors = {}; st.forEach(function (s) { corridors[s.corridor] = 1; });
+    document.getElementById("kTestedSub").textContent = Object.keys(corridors).length + " ruas tol berbeda";
+    var low = st.reduce(function (a, s) { return s.resolution[1] < a.resolution[1] ? s : a; });
+    document.getElementById("kResSub").textContent = "terendah: " + resText(low.resolution);
   }
 
   /* ---------- PETA ---------- */

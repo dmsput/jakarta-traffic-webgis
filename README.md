@@ -14,7 +14,7 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | `index.html` | Halaman dashboard (hero skyline, KPI, peta, daftar kamera) |
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
 | `assets/app.js` | Peta Leaflet, penanda, pemutar live di popup, filter, mode simulasi |
-| `data/stations.js` | 6 titik pantau hasil pengamatan manual |
+| `data/stations.js` | 16 titik pantau hasil pengamatan manual |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:
 
@@ -27,8 +27,9 @@ lalu kunjungi <http://127.0.0.1:8765/>.
 ## Data dan batasan
 
 - **Koordinat adalah perkiraan.** Dicari dari nama landmark terdekat lewat OpenStreetMap Nominatim; tingkat akurasi tertera di popup.
-  Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
-- **Repositori memuat URL HLS publik untuk 4 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
+  Untuk 12 kamera tambahan, posisi tingkat "koridor" (±3 km) diinterpolasi menurut nomor KM di antara dua titik jangkar OSM, dan tingkat "kelurahan"
+  memakai titik tengah wilayah, jadi penanda bisa meleset dari lokasi kamera sebenarnya. Dua kamera JORR belum dipetakan karena tidak ada landmark yang bisa dipastikan.
+- **Repositori memuat URL HLS publik untuk 14 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
   hanya saat titik diklik; tidak ada proxy, penyalinan, atau perekaman. Konsekuensinya pelat nomor pada video bisa terlihat, sama seperti di situs resmi.
   **Tidak ada gambar/frame CCTV di repositori.** URL bisa berubah atau mati kapan saja (pemutar menampilkan pesan bila gagal).
 - Kamera tol bersumber dari halaman publik Bina Marga (stream dihosting Jasa Marga). Hak atas stream ada pada pemiliknya;
