@@ -54,6 +54,10 @@ lalu kunjungi <http://127.0.0.1:8765/>.
 5. ⏳ Skor kepadatan per interval (disimpan sebagai agregat saja)
 6. ⏳ Dashboard live
 
+## Lisensi dan kontribusi
+
+Kode dan data buatan proyek ini berlisensi [MIT](LICENSE). Lisensi itu **tidak** mencakup siaran CCTV: hak atasnya ada pada operatornya. Ingin meneruskan proyek? Lihat [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Kredit
 
 Peta © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) · [Leaflet](https://leafletjs.com) (BSD-2-Clause) · [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
