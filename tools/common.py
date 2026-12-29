@@ -23,12 +23,11 @@ JAK_QUERIES = {
     "JKP SATPOL PP SIMPANG JL. MH. THAMRIN C08": "Jalan M.H. Thamrin, Jakarta Pusat", "JKP DISHUB JL. MH. THAMRIN C01": "Jalan M.H. Thamrin, Jakarta Pusat",
     "JKP SATPOLPP JL. MH. THAMRIN C02": "Jalan M.H. Thamrin, Jakarta Pusat", "JKP SATPOL PP SIMPANG JL. MH. THAMRIN C09": "Jalan M.H. Thamrin, Jakarta Pusat",
     "JKP POLRI UOB PLAZA C01": "UOB Plaza, Jakarta Pusat",
-    "Simpang Jl. Panglima Polim-C01": "Jalan Panglima Polim Raya, Jakarta Selatan",
-    "Jl. Sultan Agung-C03": "Jalan Sultan Agung, Jakarta Selatan", "Simpang Jl. Sultan Agung-C01": "Jalan Sultan Agung, Jakarta Selatan",
-    "Simpang Jl. Sultan Agung-C02": "Jalan Sultan Agung, Jakarta Selatan",
-    "Pasar Tanah Abang-C02": "Pasar Tanah Abang, Jakarta Pusat",
-    "Jl. Jati Baru Raya-C02": "Jalan Jati Baru Raya, Jakarta Pusat",
+    # Portal JakCCTV memberi beberapa kamera nama yang tidak cocok dengan siarannya (29 Des 2026). Kunci di sini = lokasi menurut ID pada alamat siaran.
+    "Pasar Tanah Abang-C02": "Pasar Tanah Abang, Kampung Bali, Jakarta",
+    "Jl. Manggarai Utara 2-C01": "Jalan Manggarai Utara II, Jakarta",
+    "Jl. Jati Baru Raya-C02": "Jalan Jatibaru Raya, Jakarta",
     "Simpang Jl Nurdin Raya C01": "Jalan Nurdin Raya, Jakarta",
 }
-# Sengaja TIDAK ada di daftar ini: jalan panjang (mis. Jl. Jend. Gatot Subroto ~7 km, Jl. S. Parman). Hasil Nominatim untuk sebuah jalan hanyalah
+# Sengaja TIDAK ada di daftar ini: jalan panjang (mis. Jl. Jend. Gatot Subroto ~7 km, Jl. S. Parman, Jl. KH. Mas Mansyur, Jl. Cideng Timur). Hasil Nominatim untuk sebuah jalan hanyalah
 # satu potongan jalan, jadi posisinya bisa meleset beberapa km. Kamera itu dibiarkan tanpa penanda.

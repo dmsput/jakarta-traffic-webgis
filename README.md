@@ -15,7 +15,7 @@ Yang dianalisis hanya **jenis kendaraan dan kepadatan**; tidak ada pembacaan pel
 | `assets/skyline.js` | Latar kota malam (canvas): gedung berlapis, Monas, lalu lintas |
 | `assets/app.js` | Peta Leaflet, penanda, pemutar live (popup atau dialog), filter, pencarian, mode simulasi |
 | `tools/` | Skrip pembangun posisi kamera dari nama gerbang/simpang susun dan KM (Python, lihat `tools/README.md`) |
-| `data/stations.js` | 333 kamera live: 56 dinilai manual, 277 belum dinilai (318 berpenanda di peta, 15 hanya diputar dari daftar) |
+| `data/stations.js` | 333 kamera live: 56 dinilai manual, 277 belum dinilai (313 berpenanda di peta, 20 hanya diputar dari daftar) |
 
 Murni statis (HTML/CSS/JS), tanpa build step. Buka lewat server lokal, misalnya:
 
@@ -35,7 +35,7 @@ lalu kunjungi <http://127.0.0.1:8765/>.
   Akses Tanjung Priok memakai asumsi KM 58,3 di ujung timur dan hanya diberi tingkat "segmen" (±2 km) karena tabel Wikipedia di tengah ruas berbeda sekitar 1 km dari asumsi itu. Terowongan JORR Selatan dipasangkan dengan nama menurut urutan barat ke timur. Untuk BORR hanya titik tengah segmen yang dipakai.
   Untuk 276 kamera tambahan (ditambah satu kamera jalan nasional, CT-05 Cakung Timur 1 dari halaman CCTV non-tol Bina Marga, yang hanya diberi titik tengah kelurahan), posisi diturunkan dari nama pada sumbernya: simpang susun dan gerbang tol dicocokkan ke OSM, lalu kamera disebar di antara dua simpang susun menurut nomor KM
   (tingkat "segmen", ±2 km; arah KM disimpulkan dari segmen tetangga, atau di tengah segmen bila tak jelas); kamera bernama gerbang diletakkan di gerbangnya ("landmark", ±300 m);
-  kamera kota JakCCTV memakai nama jalan pendek atau landmark ("jalan", ±2 km, ditumpuk-sebar agar bisa diklik). Kamera yang posisinya tak bisa dipastikan (15: Jl. S. Parman, Jl. KH. Mas Mansyur, dan Tangerang–Merak di barat Cikupa) **tidak diberi penanda**
+  kamera kota JakCCTV memakai nama jalan pendek atau landmark ("jalan", ±2 km, ditumpuk-sebar agar bisa diklik). Kamera yang posisinya tak bisa dipastikan (20: Jl. S. Parman, Jl. KH. Mas Mansyur, Jl. Cideng Timur, dan Tangerang–Merak di barat Cikupa) **tidak diberi penanda**
   dan diputar dari daftar. Posisi ini tidak diverifikasi di lapangan.
   Label arah A/B mengikuti teks yang tertera pada video; di halaman Bina Marga label itu tertukar untuk sebagian kamera (KM 12+750 sampai 16+650).
 - **Repositori memuat URL HLS publik untuk 331 kamera** (`stream` di `data/stations.js`). Video diputar langsung di browser pengunjung dari server operator tol,
